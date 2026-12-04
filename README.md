@@ -1,139 +1,106 @@
 <div align="center">
-
-# `C O S M I C`
-
-**INDEPENDENT BUILDER** &nbsp;·&nbsp; SOFTWARE &nbsp;·&nbsp; SYSTEMS &nbsp;·&nbsp; EXPERIMENTS
-
-`macOS` &nbsp; / &nbsp; `Apple Silicon` &nbsp; / &nbsp; `Linux` &nbsp; / &nbsp; `Web`
-
-[ REPOSITORIES ](https://github.com/its-c0smic?tab=repositories) &nbsp;·&nbsp; [ FEATURED WORK ](#01--featured-build) &nbsp;·&nbsp; [ THE WORKBENCH ](#02--the-workbench)
-
+  <img src="./assets/cosmic-room.gif" width="100%" alt="Cosmic's pixel-art developer room: a night workspace with a terminal, city window, books, plant and a sleeping cat." />
 </div>
 
-```text
-╔══════════════════════════════════════════════════════════════════════╗
-║  COSMIC / WORKSPACE                                      SESSION 01  ║
-╠══════════════════════════════╦═══════════════════════════════════════╣
-║                              ║  $ whoami                              ║
-║    ┌───────────────┐         ║  cosmic                                ║
-║    │  ░░      ░░   │         ║                                        ║
-║    │               │         ║  $ currently                            ║
-║    │  ░░      ░░   │         ║  building software, exploring systems  ║
-║    └───────────────┘         ║  and figuring out how things work.     ║
-║          /\                  ║                                        ║
-║         /  \                 ║  $ main-project                        ║
-║        /____\                ║  macintofh4                             ║
-║                              ║                                        ║
-╠══════════════════════════════╩═══════════════════════════════════════╣
-║  BUILD WITH INTENT. UNDERSTAND THE SYSTEM. MAKE IT BETTER.            ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
-
-## `> 00 / ABOUT`
-
-I'm an independent builder interested in the whole stack: the interface people use, the software underneath it, and the systems that keep it running.
-
-I like taking things apart, finding out why they behave the way they do, and turning that understanding into something useful. My work moves between web development, Apple platforms, compatibility engineering, local AI, and self-hosted infrastructure.
-
-I care about **good design, reliable engineering, performance, and the details that make software feel intentional.**
+<div align="center">
+  <sub><code>INDEPENDENT BUILDER</code> &nbsp;·&nbsp; <code>SOFTWARE</code> &nbsp;·&nbsp; <code>SYSTEMS</code> &nbsp;·&nbsp; <code>EXPERIMENTS</code></sub>
+  <br />
+  <a href="https://github.com/its-c0smic?tab=repositories">REPOSITORIES</a> &nbsp;·&nbsp;
+  <a href="https://github.com/its-c0smic/macintofh4">FEATURED PROJECT</a> &nbsp;·&nbsp;
+  <a href="https://github.com/its-c0smic">GITHUB</a>
+</div>
 
 ---
 
-## `> 01 / FEATURED BUILD`
+## `01 / ABOUT`
 
-<table>
-  <tr>
-    <td width="76" valign="top"><strong>01</strong><br><code>PUBLIC</code></td>
-    <td valign="top">
-      <h3><a href="https://github.com/its-c0smic/macintofh4">macintofh4</a></h3>
-      <p>A macOS launcher and Wine patch set for running <em>Forza Horizon 4</em> on Apple Silicon.</p>
-      <p><code>Swift</code> <code>macOS</code> <code>Apple Silicon</code> <code>CrossOver</code> <code>D3DMetal</code></p>
-      <p>Detects the CrossOver environment and game bottle, applies verified compatibility patches with backups, and provides a guided launch and restore workflow.</p>
-      <p><a href="https://github.com/its-c0smic/macintofh4">Explore the repository →</a></p>
-    </td>
-  </tr>
-</table>
+### Building beyond the interface.
 
----
+I'm Cosmic — an independent builder interested in the places where **product engineering meets systems work**.
 
-## `> 02 / THE WORKBENCH`
+I build across web, Apple platforms, and Linux. That means moving between interface design, macOS internals, compatibility work, automation, local AI, and the infrastructure that keeps software running.
+
+I care about how things work, not just how they look: understanding the failure, reading the logs, testing the edge cases, and making the result dependable.
+
+## `02 / THE WORKBENCH`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 — PRODUCT & INTERFACE</h3>
-      Building web experiences and applications with attention to layout, interaction, motion, and usability.
-      <br><br>
-      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>GSAP</code>
+      <strong>01 &nbsp; PRODUCT / INTERFACE</strong><br />
+      Building considered web experiences and practical applications, with attention to interaction, motion, and visual detail.<br /><br />
+      <sub>Next.js · React · TypeScript · Tailwind · GSAP</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>02 — SYSTEMS & PERFORMANCE</h3>
-      Exploring macOS internals, Apple Silicon, compatibility layers, automation, and software behaviour under real workloads.
-      <br><br>
-      <code>macOS</code> <code>Swift</code> <code>Python</code> <code>C++</code> <code>Bash</code>
+      <strong>02 &nbsp; SYSTEMS / PERFORMANCE</strong><br />
+      Exploring macOS, Apple Silicon, compatibility layers, automation, and what software does under real workloads.<br /><br />
+      <sub>macOS · Swift · C++ · Python · Bash · Wine</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 — LOCAL AI & AUTOMATION</h3>
-      Experimenting with local models, coding agents, tool integrations, and workflows that keep control close to the machine.
-      <br><br>
-      <code>Ollama</code> <code>OpenCode</code> <code>MCP</code> <code>PyTorch</code>
+      <strong>03 &nbsp; LOCAL AI / AUTOMATION</strong><br />
+      Experimenting with local models, coding agents, tool integrations, and workflows that keep control close to the machine.<br /><br />
+      <sub>Ollama · OpenCode · MCP · PyTorch</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>04 — INFRASTRUCTURE</h3>
-      Building a practical home-lab foundation around Linux services, networking, storage, and self-hosted software.
-      <br><br>
-      <code>Debian</code> <code>SSH</code> <code>UFW</code> <code>Tailscale</code>
+      <strong>04 &nbsp; INFRASTRUCTURE / LAB</strong><br />
+      Building a practical Linux environment around self-hosted services, networking, storage, and automation.<br /><br />
+      <sub>Debian · Linux · SSH · UFW · Tailscale</sub>
     </td>
   </tr>
 </table>
 
----
-
-## `> 03 / CURRENT EXPERIMENTS`
-
-| PROJECT / AREA | CURRENT DIRECTION |
-|:--|:--|
-| **WiFi Share** | A small local-network file-sharing utility focused on a simple device-to-device workflow. |
-| **Duo** | An iOS application project, including the product experience and Apple platform release workflow. |
-| **Local AI** | Running local models and connecting them to coding tools, project context, and repeatable workflows. |
-| **Home lab** | A Debian-based server for self-hosted services, storage, networking, and automation experiments. |
-
-<sub>These are active explorations; the repository linked above is the public project featured here.</sub>
-
----
-
-## `> 04 / TOOLCHAIN`
-
-| AREA | TOOLS & TECHNOLOGIES |
-|:--|:--|
-| **Web** | Next.js · React · TypeScript · Tailwind CSS · GSAP |
-| **Apple** | Swift · macOS · Xcode · Apple Silicon |
-| **Systems** | Python · C++ · Bash · Linux · Wine |
-| **AI tooling** | Ollama · OpenCode · MCP · PyTorch |
-| **Infrastructure** | Debian · SSH · UFW · Tailscale · Git |
-
----
-
-## `> 05 / PRINCIPLES`
-
-```text
-01  Understand the problem before reaching for a framework.
-02  Read the logs. Follow the evidence. Know what changed.
-03  Treat performance and reliability as part of the design.
-04  Build things people can actually use.
-05  Keep learning; keep shipping; improve the process.
-```
+## `03 / FEATURED BUILD`
 
 <div align="center">
+  <a href="https://github.com/its-c0smic/macintofh4">
+    <img src="./assets/macintofh4.svg" width="100%" alt="Featured repository card for macintofh4, a macOS launcher and Wine patch set for Forza Horizon 4 on Apple Silicon." />
+  </a>
+</div>
+
+**[macintofh4](https://github.com/its-c0smic/macintofh4)** is a macOS launcher and Wine patch set for running Forza Horizon 4 on Apple Silicon. It detects CrossOver and Steam libraries, applies compatibility patches with backups and checksum checks, and can restore the original files.
+
+The interesting part is the engineering underneath the launcher: compatibility debugging, safe file handling, recovery paths, and making a complicated setup usable without a terminal.
+
+## `04 / CURRENT EXPERIMENTS`
+
+| Area | What I'm exploring |
+|:--|:--|
+| **WiFi Share** | A local-network file-sharing utility focused on a direct device-to-device workflow. |
+| **Duo** | An iOS application in development, including the interface and Apple signing/release workflow. |
+| **Local AI workbench** | Local coding models, OpenCode, Ollama, MCP tools, and reliable agent workflows. |
+| **Home lab** | A Debian-based foundation for self-hosted services, storage, networking, and automation. |
+
+<sub>These are workbench projects and experiments; the public repository above is the featured published build.</sub>
+
+## `05 / THE TOOL DRAWER`
+
+<div align="center">
+  <img src="./assets/languages.svg" width="100%" alt="Language distribution across Cosmic's public GitHub repositories, refreshed by GitHub Actions." />
+</div>
+
+| Building | Working with |
+|:--|:--|
+| **Web** | Next.js, React, TypeScript, Tailwind CSS, GSAP |
+| **Apple / desktop** | Swift, macOS, Apple Silicon, CrossOver, Wine |
+| **Systems** | C++, Python, Bash, Debian, SSH |
+| **AI / tooling** | Ollama, OpenCode, MCP, PyTorch |
+
+## `06 / GITHUB SIGNAL`
+
+<div align="center">
+  <img src="./assets/stats.svg" width="100%" alt="Live GitHub profile statistics: public repositories, followers, repository stars and contributions in the last year." />
+  <br />
+  <img src="./assets/activity.svg" width="100%" alt="Contribution activity heatmap for the last 12 months, generated from GitHub's public contribution calendar." />
+</div>
 
 ---
 
-**LESS NOISE. MORE USEFUL SOFTWARE.**
-
-[GitHub](https://github.com/its-c0smic) &nbsp;·&nbsp; [Repositories](https://github.com/its-c0smic?tab=repositories)
-
-<sub>Built with Markdown and GitHub-supported HTML. No embedded images, GIFs, external stats cards, or image-based badges.</sub>
-
+<div align="center">
+  <strong>UNDERSTAND THE SYSTEM. BUILD THE THING. MAKE IT BETTER.</strong>
+  <br />
+  <sub>Always learning. Always testing. Always building.</sub>
+  <br /><br />
+  <a href="https://github.com/its-c0smic">github.com/its-c0smic</a>
 </div>
