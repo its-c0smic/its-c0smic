@@ -35,12 +35,6 @@ A macOS launcher and Wine patch set for running Forza Horizon 4 on Apple Silicon
 
 The interesting work is underneath the launcher: compatibility debugging, safe file handling, recovery paths, and making failure states understandable.
 
-## Current experiments
-
-- **WiFi Share** — direct, local-network file sharing
-- **Duo** — an iOS app with interface, signing, and release workflows
-- **Local AI workbench** — local coding models and reliable agent tooling
-- **Home lab** — Debian, storage, networking, and automation
 
 ## Tools
 
