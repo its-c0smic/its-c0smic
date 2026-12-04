@@ -14,7 +14,7 @@
 
 ## Building beyond the interface
 
-I'm Cosmic — an independent builder working across web, Apple platforms, Linux, and the places where product engineering meets systems work.
+An independent builder working across web, Apple platforms, Linux, and the places where product engineering meets systems work.
 
 I care about how things work under the surface: failure states, logs, edge cases, performance, recovery, and dependable tools that make complicated systems feel simple.
 
